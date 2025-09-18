@@ -1,0 +1,9 @@
+secret: "super-secret"   # 用于生成连接 token
+api_key: "api-key-secret"
+admin: true
+admin_password: "admin"
+admin_secret: "admin-secret"
+allowed_origins: ["*"]
+
+# 开启 websocket
+engine: memory

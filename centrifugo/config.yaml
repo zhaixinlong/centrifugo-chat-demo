@@ -1,0 +1,20 @@
+version: 6
+
+client:
+  allowed_origins: ["*"]
+  token:
+    hmac_secret_key: "super-secret"
+
+http:
+  api_key: "api-key-secret"
+
+admin:
+  enabled: true
+  password: "admin"
+  secret: "admin-secret"
+
+engine:
+  type: memory
+
+log:
+  level: info

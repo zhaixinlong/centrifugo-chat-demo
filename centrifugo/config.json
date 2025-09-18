@@ -1,0 +1,16 @@
+{
+  "client": {
+    "token": {
+      "hmac_secret_key": "4e9eafcf-0120-4ddd-b668-8dc40072c78e"
+    },
+    "allowed_origins": ["*"]
+  },
+  "http_api": {
+    "key": "4e9eafcf-0120-4ddd-b668-8dc40072c78e"
+  },
+  "admin": {
+    "enabled": false,
+    "password": "4e9eafcf-0120-4ddd-b668-8dc40072c78e",
+    "secret": "4e9eafcf-0120-4ddd-b668-8dc40072c78e"
+  }
+}

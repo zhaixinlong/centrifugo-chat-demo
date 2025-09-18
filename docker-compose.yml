@@ -1,0 +1,29 @@
+# version: "3.9"
+
+services:
+  centrifugo:
+    image: centrifugo/centrifugo:v6
+    # command: centrifugo -c /centrifugo/config.json --admin
+    command: centrifugo -c /centrifugo/config.json
+    volumes:
+      - ./centrifugo/config.yaml:/centrifugo/config.yaml:ro
+    ports:
+      - "8000:8000"   # Websocket & API
+      - "8001:8001"   # Admin UI
+    restart: unless-stopped
+
+  # backend:
+  #   build: ./backend
+  #   ports:
+  #     - "8080:8080"
+  #   depends_on:
+  #     - centrifugo
+  #   restart: unless-stopped
+
+  # frontend:
+  #   build: ./frontend
+  #   ports:
+  #     - "5173:5173"
+  #   depends_on:
+  #     - backend
+  #   restart: unless-stopped
